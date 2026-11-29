@@ -1,12 +1,12 @@
 # 🚀 A1 Startup Strategy Advisor (Multi-Agent System)
 
 [![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/MaryamArif85/AI-Startup-Advisor)
-[![Streamlit App](https://img.shields.io/badge/Streamlit-Live%20App-FF4B4B?style=for-the-badge&logo=streamlit)](YOUR_STREAMLIT_LIVE_APP_URL_HERE)
+[![Streamlit App](https://img.shields.io/badge/Streamlit-Live%20App-FF4B4B?style=for-the-badge&logo=streamlit)](https://ai-startup-advisor-3r8r7ohdch8zpphh8zqeqe.streamlit.app/)
 
 An AI-powered startup strategy advisory system built with **LangGraph**, **Streamlit**, **ChromaDB**, and **ReportLab**. The system orchestrates **6 specialized AI agents** over a shared Pydantic state (`AdvisorState`) to validate startup concepts, perform RAG-grounded market research, run competitor and SWOT analyses, design business models, project financial break-even horizons, and generate investor pitch summaries with downloadable Markdown and PDF reports.
 
 - **GitHub Repository:** `YOUR_GITHUB_REPO_URL_HERE`
-- **Live Streamlit App:** `YOUR_STREAMLIT_LIVE_APP_URL_HERE`
+- **Live Streamlit App:** `https://ai-startup-advisor-3r8r7ohdch8zpphh8zqeqe.streamlit.app/`
 
 ---
 
@@ -130,7 +130,7 @@ streamlit run streamlit_app.py
 ```
 
 - **Local Web Application UI:** `http://localhost:8501`
-- **Live Deployed App:** `YOUR_STREAMLIT_LIVE_APP_URL_HERE`
+- **Live Deployed App:** `https://ai-startup-advisor-3r8r7ohdch8zpphh8zqeqe.streamlit.app/`
 
 ### Workflow Overview
 1. **Enter or Select an Idea:** Pick a sample startup concept or enter a custom startup idea and optional target audience.
