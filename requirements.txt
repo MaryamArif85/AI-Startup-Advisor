@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+streamlit
+langgraph
+langchain
+langchain-core
+#langchain-openai
+langchain-chroma
+pydantic
+reportlab
+requests
+pandas
+python-dotenv
+sentence-transformers
+langchain[google-genai]
