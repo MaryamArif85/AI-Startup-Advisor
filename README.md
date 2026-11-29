@@ -5,7 +5,7 @@
 
 An AI-powered startup strategy advisory system built with **LangGraph**, **Streamlit**, **ChromaDB**, and **ReportLab**. The system orchestrates **6 specialized AI agents** over a shared Pydantic state (`AdvisorState`) to validate startup concepts, perform RAG-grounded market research, run competitor and SWOT analyses, design business models, project financial break-even horizons, and generate investor pitch summaries with downloadable Markdown and PDF reports.
 
-- **GitHub Repository:** `YOUR_GITHUB_REPO_URL_HERE`
+- **GitHub Repository:** ` https://github.com/MaryamArif85/AI-Startup-Advisor`
 - **Live Streamlit App:** `https://ai-startup-advisor-3r8r7ohdch8zpphh8zqeqe.streamlit.app/`
 
 ---
